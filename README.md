@@ -25,10 +25,12 @@ Detect trends and patterns in sales data
 <img width="1920" height="1200" alt="Screenshot (317)" src="https://github.com/user-attachments/assets/053193f2-7a9e-4d2a-b233-a88b25cbeb8b" />
 
 # 3)Discount Strategy Impact
-<img width="1920" height="1200" alt="Screenshot (317)" src="https://github.com/user-attachments/assets/fa84cd41-8061-4608-996e-cbea11e99353" />
+<img width="1920" height="1200" alt="Screenshot (318)" src="https://github.com/user-attachments/assets/18d239e9-27dc-41fb-801b-59ddf81a2e10" />
+
 
 # 4)Yearly Sales trend
-<img width="1920" height="1200" alt="Screenshot (317)" src="https://github.com/user-attachments/assets/8e1ff8e5-75e3-460d-976e-5046300ce9ce" />
+<img width="1920" height="1200" alt="Screenshot (316)" src="https://github.com/user-attachments/assets/c4957b9f-090d-4c56-bb3f-c74a2a6a57fb" />
+
 
 ##  Key Insights
 
